@@ -2939,7 +2939,7 @@ sudo<span class="w"> </span>docker<span class="w"> </span>compose<span class="w"
 </tr>
 <tr>
 <td>핵심 장비 강조</td>
-<td><code>skr-DB</code>, <code>skr-Portal#1</code>~<code>skr-Portal#8</code> 카드는 테두리를 기본의 5배(5px) 두께로 표시 (호스트명 대소문자 무시). 임계치 초과로 깜빡일 때는 경고 테두리(6px)가 우선</td>
+<td><code>svr-DB</code>, <code>svr-Portal#1</code>~<code>svr-Portal#8</code> 카드는 테두리를 임계치 경고 테두리와 같은 6px 두께(회색)로 표시 (호스트명 대소문자 무시). 임계치 초과 시에는 빨간 깜빡임 경고 테두리로 바뀜</td>
 </tr>
 </tbody>
 </table>
@@ -4382,6 +4382,16 @@ SNMP Community/포트 설정을 확인하십시오.</p>
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-11</td>
+<td>개선</td>
+<td>핵심 장비(<code>svr-DB</code>, <code>svr-Portal#1</code>~<code>#8</code>) 카드 테두리 두께를 5px → 6px로 변경해 임계치 경고 테두리와 같은 두께로 맞춤.</td>
+</tr>
+<tr>
+<td>2026-12-11</td>
+<td>버그수정</td>
+<td>핵심 장비 테두리 강조가 적용되지 않던 문제 수정 — 실제 장비명이 <code>svr-DB</code>, <code>svr-Portal#1</code>~<code>#8</code>인데 <code>skr-</code>로 매칭하고 있었음. 매칭 접두사를 <code>svr-</code>로 변경.</td>
+</tr>
 <tr>
 <td>2026-12-11</td>
 <td>개선</td>
